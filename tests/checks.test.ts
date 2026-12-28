@@ -194,6 +194,22 @@ describe("server-info", () => {
   });
 });
 
-it("context-size flags a huge tool and a huge server", () => {
-  expect(run("context-size", server(tool({ description: "word ".repeat(10_000) })))).toEqual(["medium", "low"]);
+describe("context-size", () => {
+  const long = "word ".repeat(10_000);
+
+  it("flags a huge tool and a huge server", () => {
+    expect(run("context-size", server(tool({ description: long })))).toEqual(["medium", "low"]);
+  });
+  it("counts the input schema", () => {
+    const inputSchema = { type: "object", properties: { text: { type: "string", description: long } } };
+    expect(run("context-size", server(tool({ inputSchema })))).toEqual(["medium", "low"]);
+  });
+  it.each([
+    ["icons", { icons: [{ src: `data:image/svg+xml;base64,${long}` }] }],
+    ["the output schema", { outputSchema: { type: "object", description: long } }],
+    ["_meta", { _meta: { note: long } }],
+  ])("ignores %s, which the model does not read", (_, extra) => {
+    const [parsed] = parseTools([{ ...tool(), ...extra }]);
+    expect(run("context-size", server(parsed!))).toEqual([]);
+  });
 });
