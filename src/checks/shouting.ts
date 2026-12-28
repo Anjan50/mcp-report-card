@@ -7,7 +7,7 @@ const ACRONYMS = new Set(["HTTP", "HTTPS", "JSON", "HTML", "YAML", "UUID", "ASCI
 function hasShouting(text: string): boolean {
   for (const [phrase] of text.matchAll(/\b[A-Z]{4,}(?:\s+[A-Z]{4,})+\b/g)) {
     const words = phrase.split(/\s+/);
-    if (words.some((word, index) => index > 0 && !ACRONYMS.has(word) && !ACRONYMS.has(words[index - 1]))) {
+    if (words.some((word, index) => index > 0 && !ACRONYMS.has(word) && !ACRONYMS.has(words[index - 1]!))) {
       return true;
     }
   }
