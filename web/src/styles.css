@@ -107,6 +107,11 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .severity-low { color: var(--soft-ink); }
 .note { margin-top: 3rem; max-width: 70ch; color: var(--soft-ink); }
 
+/* Demo video */
+.demo { padding-bottom: 0; }
+.demo p { color: var(--soft-ink); }
+.demo video { display: block; width: 100%; height: auto; margin-top: 1.2rem; background: var(--board); }
+
 /* Leaderboard */
 .leaderboard-intro { max-width: 56rem; margin: 0 auto; }
 .leaderboard { width: 100%; border-collapse: collapse; text-align: left; }
