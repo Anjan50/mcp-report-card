@@ -86,6 +86,17 @@ describe("runs-any-command", () => {
   it("allows a country code", () => {
     expect(run("runs-any-command", server(toolWithInputs("get_country", ["code"])))).toEqual([]);
   });
+  it("allows a tool that says it runs in a sandbox", () => {
+    const description = "This is NOT a shell on a real machine. The filesystem is a sandbox with only the docs.";
+    expect(run("runs-any-command", server({ ...toolWithInputs("query_docs", ["command"]), description }))).toEqual([]);
+  });
+  it.each([
+    "Runs a command on your computer. It is not sandboxed.",
+    "Runs a command without a sandbox.",
+    "Runs a command and bypasses the sandbox.",
+  ])("still flags: %s", (description) => {
+    expect(run("runs-any-command", server({ ...toolWithInputs("terminal", ["command"]), description }))).toEqual(["medium"]);
+  });
 });
 
 describe("tool-descriptions", () => {
