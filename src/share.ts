@@ -20,8 +20,8 @@ export async function badgeMarkdown(report: Report): Promise<string> {
 }
 
 export async function encodeReport({ server, toolCount, checkedAt, results }: Report): Promise<string> {
-  const failed = results.filter(({ findings }) => findings.length > 0);
-  const json = JSON.stringify({ server, toolCount, checkedAt, results: failed });
+  const nonPassing = results.filter(({ findings, notChecked }) => findings.length > 0 || notChecked);
+  const json = JSON.stringify({ server, toolCount, checkedAt, results: nonPassing });
   const compressed = new Blob([json]).stream().pipeThrough(new CompressionStream("deflate-raw"));
   const bytes = new Uint8Array(await new Response(compressed).arrayBuffer());
   const binary = Array.from(bytes, (byte) => String.fromCharCode(byte)).join("");
@@ -57,12 +57,18 @@ function parseReport(data: any): Report {
   const toolCount = Number(data.toolCount);
   if (!Number.isInteger(toolCount) || toolCount < 1) throw new Error("bad tool count");
   if (Number.isNaN(Date.parse(data.checkedAt))) throw new Error("bad date");
-  const findingsById = new Map<string, Finding[]>(data.results.map((result: any) => [result.checkId, result.findings.map(parseFinding)]));
+  const resultsById = new Map<string, Report["results"][number]>(data.results.map((result: any) => {
+    const findings: Finding[] = result.findings.map(parseFinding);
+    const notChecked = findings.length === 0 && result.notChecked === true;
+    return [result.checkId, notChecked
+      ? { checkId: result.checkId, findings, notChecked: true }
+      : { checkId: result.checkId, findings }];
+  }));
   return gradeFindings({
     server: { name: String(data.server.name), version: data.server.version && String(data.server.version) },
     toolCount,
     checkedAt: data.checkedAt,
-    results: checks.map(({ id }) => ({ checkId: id, findings: findingsById.get(id) ?? [] })),
+    results: checks.map(({ id }) => resultsById.get(id) ?? { checkId: id, findings: [] }),
   });
 }
 

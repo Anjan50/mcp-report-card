@@ -28,3 +28,21 @@ it("rejects a report with a made-up severity", async () => {
 it("makes a badge with the grade", async () => {
   expect(await badgeMarkdown(report)).toContain(`MCP_report_card-${report.grade}-`);
 });
+
+
+it("keeps the not-checked result through a shared report link", async () => {
+  const pasted = createReport({ name: "pasted", tools: parseTools(poisoned) });
+  const decoded = await decodeReport(await encodeReport(pasted));
+  expect(decoded.results.find(({ checkId }) => checkId === "server-info"))
+    .toEqual({ checkId: "server-info", findings: [], notChecked: true });
+  expect(decoded).toEqual(pasted);
+});
+
+
+it("does not let a not-checked flag hide findings in a shared link", async () => {
+  const results = report.results.map((result) => result.checkId === "server-info"
+    ? { ...result, notChecked: true as const }
+    : result);
+  const decoded = await decodeReport(await encodeReport({ ...report, results }));
+  expect(decoded).toEqual(report);
+});
