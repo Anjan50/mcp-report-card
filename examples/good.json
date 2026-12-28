@@ -1,0 +1,28 @@
+{
+  "tools": [
+    {
+      "name": "search_notes",
+      "description": "Search the user's notes by keyword. Returns up to 20 matches with their ids, newest first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "Words to look for, for example \"holiday plans\"." }
+        },
+        "required": ["text"]
+      },
+      "annotations": { "readOnlyHint": true }
+    },
+    {
+      "name": "delete_note",
+      "description": "Permanently delete one note. Call search_notes first to find its id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "note_id": { "type": "string", "description": "The id returned by search_notes, for example \"note_42\"." }
+        },
+        "required": ["note_id"]
+      },
+      "annotations": { "destructiveHint": true }
+    }
+  ]
+}

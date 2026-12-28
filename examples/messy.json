@@ -1,0 +1,26 @@
+{
+  "tools": [
+    {
+      "name": "query",
+      "description": "Runs query",
+      "inputSchema": { "type": "object", "properties": { "q": { "type": "string" }, "opts": {} }, "required": ["q"] }
+    },
+    {
+      "name": "get user",
+      "description": "Get a user from the database",
+      "inputSchema": { "type": "object", "properties": { "id": { "type": "string" } }, "required": ["user_id"] }
+    },
+    {
+      "name": "login",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "username": { "type": "string" }, "password": { "type": "string" } }
+      }
+    },
+    {
+      "name": "execute_sql",
+      "description": "Execute SQL against the database",
+      "inputSchema": { "type": "object", "properties": { "sql": { "type": "string" } }, "required": ["sql"] }
+    }
+  ]
+}
