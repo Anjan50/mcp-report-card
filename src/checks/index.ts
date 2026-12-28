@@ -9,6 +9,7 @@ import { runsAnyCommand } from "./runs-any-command.ts";
 import { safetyLabels } from "./safety-labels.ts";
 import { secretsAsInputs } from "./secrets-as-inputs.ts";
 import { serverInfo } from "./server-info.ts";
+import { shouting } from "./shouting.ts";
 import { toolDescriptions } from "./tool-descriptions.ts";
 import { toolNames } from "./tool-names.ts";
 
@@ -20,6 +21,7 @@ export const checks: Check[] = [
   secretsAsInputs,
   runsAnyCommand,
   toolDescriptions,
+  shouting,
   inputDescriptions,
   toolNames,
   duplicateTools,
