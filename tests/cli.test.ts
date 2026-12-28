@@ -60,6 +60,7 @@ it("prints a report and a link", async () => {
   expect(code).toBe(0);
   expect(stdout).toContain("tries to control the AI model");
   expect(stdout).toContain("#report=");
+  expect(stdout).not.toContain("\u001B"); // no color codes when the output is not a terminal
 });
 
 it("leaves the server's own flags alone", async () => {
