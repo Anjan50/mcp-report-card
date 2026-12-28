@@ -1,0 +1,235 @@
+[
+  {
+    "name": "Bun Docs",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 4,
+    "checkedAt": "2026-12-28T02:00:22.170Z",
+    "report": "BcFNCsIwEAbQq8i3TsNkKCqz8-cIriwuJA4o1gxkkm5K7-57K1zrohWyojx_CsG5l93VsiNg0eofKxCkSJGwBTSz-WK9NMgYkN-av_o6NQiYeD8kHvh4IxYiYY7pQHcEVPU-N4dMj-0P"
+  },
+  {
+    "name": "Context7",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:22.237Z",
+    "report": "BcFBCsIwEAXQu_x1GsZvsTo76RW6sriQOqBYE0imRSi9u-9tqFZWK9AN6fE1KPqc3H7eIWC1Ut85QdHGS6RgD_Cc5z4vyaEMmF42fex5dSgoPDUHNjwPQhVRMvLY3RBQrC6zV-h43_8"
+  },
+  {
+    "name": "Exa",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:22.711Z",
+    "report": "BcFBCsIwEEDRu_x1GpIRrMxOxBt0pbgodUCxJpCkRSi9u-9tVCurFXQjjV9Duf5GHKuV-s4J5eB7H9gdLef5kpfUUHFML5s-9jw3FAly7KJ0chqCaAgq4vsYbziK1WVuFb0_9j8"
+  },
+  {
+    "name": "LangChain Docs",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:24.576Z",
+    "report": "BcGxDoIwEAbgVzH_XJrjVDS3GRwdnTQOTb0IEdukV1gI7-73rTAtixbIihR-CsEtpE8_hDHtrjkaHBYtNuYEQevJEzaHmvPU5zlVyN4hDhq_-r5UCJi4a1pu-HwnFiLhgz-eugccito8VYM8X9sf"
+  },
+  {
+    "name": "MCP Docs",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:24.875Z",
+    "report": "BcG7CsJAEAXQX5Fbb5bJ-ArTSWwFCyvFQtYBxWQHdjZpQv7dcxa4llkLZEF-jQrBpb9uzpYcAbMW_1qGoI0UCWtANRt6m3KFbAPSR9NP36cKARMfmpYb7m7EQiS8i91xf0dAUZ-G6pDHc_0D"
+  },
+  {
+    "name": "Microsoft Learn",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:24.970Z",
+    "report": "BcG7DsIwDAXQX0F3TiPXIB7eECtsTCCGKhhR0caSk3ap-u-cs6Coz-qQBbkbFYJbn9yKfermqp1nBMzqpbcMQRspEtaAajZcbMoVsg1IX00_fZ8rBEy8b1pu-HgnFiLhXTwd6IEA1zINtUCer_UP"
+  },
+  {
+    "name": "Nuxt",
+    "grade": "A",
+    "score": 100,
+    "toolCount": 17,
+    "checkedAt": "2026-12-28T02:00:25.321Z",
+    "report": "BcHBCsIwDAbgd_nPXUkyppKbeN_Jk8ODzIDibKFNhzD27n7fhmpltQLdkB5fg2JsP0fAaqW-c4KCYh-ZsQd4zsslt-RQPgbML5s_9jw7FEJy6Fg6OV1JlEhliL3wDQHFalu8Qqf7_gc"
+  },
+  {
+    "name": "Everything (reference server)",
+    "grade": "A",
+    "score": 99,
+    "toolCount": 13,
+    "checkedAt": "2026-12-28T02:00:24.671Z",
+    "report": "VY9BS8QwGET_ysecFNrSVlklNxERL572pOshpLNtsE1KktZdlv532S2K3ufNvDkhMswMUCc4PRAKTzPDMXXWtXIVuGegM5Q1do0MM0O03kGhKsqixJIhed8_-sklqOomg-loPtk8JCjUZb3Jqzqv77dlrcpS1bfF5q56Q4bAOPUpQr2fVuSlgYJ145TyhtEEOybrXUSGvXWNde2ajZwZbDpCYWBjpwGrARRapjww-ikY5r_yyDAwRt2e7716-VMuex9khx9mexy5Q3FZPEDh2c4UatPJRUv0P_bLpk5SR-FhpElszm2DTqJdI9oJD3oYe8qs-4kFlo_lY_kG"
+  },
+  {
+    "name": "Svelte",
+    "grade": "A",
+    "score": 96,
+    "toolCount": 4,
+    "checkedAt": "2026-12-28T02:00:26.176Z",
+    "report": "jc8xT-QwFATgv_I0dRJlo7sFuUMUiOYaqA4oTDxLLBJ7Zb-EwGr_O0q2YGkQ_Zt58x2QmSYmmAOCHQiDu4m9EgUmpuxjgEFd1dUGxwIaY38dx6Awfwq0HdtXuiuFQVM323LTlM3lfd2YujbNttpcbP-jQGIee80wD4dT5NbBwIf9qKVjbpPfq48ho8DOB-fDy-k2c2Ly-g6Dgc6PA04DYJDXjaUdNe78zIQCA3O2LwvgX5SzWtnFJI9oo-MjqvXHDIMbP1Fo207WIWK_Zd68dqIdhfOerdItLYNVscGJDcLZDvueMtl-ZIXj07E4t7UxKGcts__gD6o-vv2SdN_5LDFQHHc--HXjmJnFPsdRZVP8rS9E4ytD_iLedTEpw-o4xy2GxCFOPNmzaLfQEiXZxP59qXar6un4CQ"
+  },
+  {
+    "name": "AWS Knowledge",
+    "grade": "A",
+    "score": 95,
+    "toolCount": 5,
+    "checkedAt": "2026-12-28T02:00:22.042Z",
+    "report": "VY8xa8MwEIX_yvFmxyiiLUVb6FQ6JlBoySDsiyXq6IJ0tluM_3txnaXTDXff--7NKJxHznAzkr8yHA7vR3pLMvXcdowKI-cSJcFhX5vaYKmgIv2LDEnhHis0gZsvbg8KB2vs025vd_b5ZKwzxllbmwf7gQqZy9BrgfucN-S1hbvrdzFdBBUuMbUxddtR4ZFz1B849DKhwpVL8d364ykwbSR1ceRCSSimonloNEoq9V_WNxyOrKSB_21JbuskFfJUgmSlm8--y_4WSBJNwW_QXRELXSSTTy1NITaB1v4rXdRnpSlqqLGcl_PyCw"
+  },
+  {
+    "name": "DeepWiki",
+    "grade": "A",
+    "score": 95,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:22.766Z",
+    "report": "5Y_BSsQwFEV_5fHWmVKjjJLdoAtduREEZRhi8zoNzSSa99paSv9dOl0J-gO6v_fceyZkyj1lNBNGeyI0eEf0_uxbjwp7yuxTRINXRVlonBVKSuE2dVHQXCqsGqpacjtBg7rU282F3uibp1KbsjRaF9fb7QsqzMRdEEbzOq2VB4cG2dYk4ybYNwqMCmsfnY_HNcbUU_YyosGQBlyH0aDl9jD41h8-OmJZzik8EbM9nr8nYohJgO0IQ0PSUAYvkGIYIZN1DM6KhZTBBk5QNTYeicFLcT7wiQZ3zoGNMYld8GxgOjcfYxjvfRQDkjuCGXz9nawW6gSOWHJXie_ph3hlIzgKJLSkU095yF6owFn97rzgV-kqRaEo_K-kV3SX6a9Y7-f9_AU"
+  },
+  {
+    "name": "Nuxt UI",
+    "grade": "A",
+    "score": 95,
+    "toolCount": 12,
+    "checkedAt": "2026-12-28T02:00:25.510Z",
+    "report": "VZCxbsMwDER_hbjZMWQBKQptRacsXZouLTIINmMJdaRApO0Ugf-9cJ2lEwfy3SPuDuEycYG7I_kLw-FtvCl9HFBh4iIxJzg0takNlgqa8_Cax6Rwja3QBm6_uXtROFhjn3aN3dnno7HOGGf39b4xn6hQWMZBBe7rviGHDu5h3sV0zqhwjqmLqd-OhCcuUX_gMOQZFS4s4vv1vWNg2kjq48RCKVNMomVsNeYk9V_WDQ7vrKSB_20pX9dJmsmThFyUrr74vvhroJxoDn6DHooodM6FfOpoDrENtBaw0qK-KM1RQ43ltJyWXw"
+  },
+  {
+    "name": "Sequential Thinking (reference server)",
+    "grade": "A",
+    "score": 95,
+    "toolCount": 1,
+    "checkedAt": "2026-12-28T02:00:27.373Z",
+    "report": "VY-xboNADIZfxfLUSgQBkZrqtqpT52ZqleEEhrNCfPRsoFXEu1eEdOjkwf9nf_8VldJECd0VxV8IHb7T10hi7Hs4BpYzSwcPiVpKJDXBln_EDCdKylHQYZkXeYFLhhZj_xpHMXRlhnWg-kzNi6HDqqiedmW1q56PReWKwlWHfH_Yf2CGiXTsTdF9XjfkrUF399qxtBEzbFkalm4LKU2U2H7QYR9nzPBCqr5b5Y_hzxA6nkhBIrCopbE2jqL57db3raaBBfq3hTisEyyCBw0xGQw--S75IUAUmIPfoPsLVmhjAi8NzIHrAGv_lVbzyWBmCzkup-W0_AI"
+  },
+  {
+    "name": "Trivago",
+    "grade": "A",
+    "score": 95,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:25.953Z",
+    "report": "xc_BbsIwEATQX7Hm7EQhEAS-VT31XE6tOLj2llgkNvJuUijKv1eQL6Cq1PvM7psrmPJIGeaKaHuCwS6H0R4SNEbKHFKEQVWuywqThqTUPachCsxSw7XkjuSfBAZ1Va-LRV3Um11Vm6oydVNum-UbNDLx0AnDvF_nyouHgUtR6CwFh2-CxmeIPsTDnGIaKQe5wKBLX5j_wkBmW2GdS32fvJWQYpGtDwMXTDa7Fho9MdvDfUsbWKVIytNniOGWVgMTK_uRBlG1XjUrJelIkcu74QyD1zZloaikvfXY5XC6F230KlOfRlIhngZhJa0VZTOpbDN1l9tpX2LSjw74jXy5av5F7oklxNl9ysFRIZmi50f0C71tNn-v30_76Qc"
+  },
+  {
+    "name": "Jina AI",
+    "grade": "A",
+    "score": 94,
+    "toolCount": 15,
+    "checkedAt": "2026-12-28T02:00:23.808Z",
+    "report": "1dI9b9swEAbgv0K8syxIKloY3IIMRTJk6tQ6EM7URWLCD5U8KjYM__fC8ZIsLTIEqbcb7uN5gTsgc1o4QR8QyDM0bm0gdXWDCgunbGOARlu367rFsYLE6K5jCQLdfq1gJjZPPFwJNLqm-7Zqu1W3_tF0uml096VeN-ufqJA4FycZ-tfhPHIzQMOGuchq4GySncXGkFHhwYbBhvHcm3nhZGUPDc-DLR5nATTGwjn3AwmL9dyX5FDBc840nlLcRfVqsXqISW1Qktugfjmyg8Z3u7BiMpN6kSh6M_JsZVIyseLdzEZ4OC3xJIrCoCgo3pGfHauFXOEax-qvXEOzlMR9Nok55CnKf0_OTMlM_TNv_838XTjtN6jUBqH4c-GioVPLJ_sp7ezy_gSfas45hQsjP9pA_dbF8cLc1tPI-UI_PCbpt_s-seOFguF3xZA49x9Ivz_eH_8A"
+  },
+  {
+    "name": "Hugging Face",
+    "grade": "A",
+    "score": 93,
+    "toolCount": 3,
+    "checkedAt": "2026-12-28T02:00:23.829Z",
+    "report": "rZAxb9swEEb_yuFmWZDpNE24FQXaZumSTG2MghU_iUQkUiBPslND_72QPNTukC7d73t4706ckSYk1icOpgdr_jK2rQ8tfTI1uOAJKfsYWHNVvivveS5YYuw-xjEI613BtUP9AvtBWLOq1O1mqzbq7qlSuqq02pV36v4bF5yQx04y6--n8-TBsmYfhlE2FrlOfhAfQ-aCGx-sD-35NmNC8vLKmntYP_Z8FmDNrvnRLPc9cjbt4v410gWLmpjomeOAZFb2M5cr_siaP_sJBFM7Wh3IXC0PXhyJA-E4oBbYhdUbIRMsmUA4mn7oQJPpRpQ87-fiMquOQXCUTfa_8EZQFw9XNQcXTe-vip6czxQDyKLxwa9yY0Ym8zOOQtvifbUliS8I-U_bo4tJENaAy6pFPqGPE87RmcQtTQmUTEL3uqBtyUvMG5p_Pf0fiqrY3aj_r7if9_Nv"
+  },
+  {
+    "name": "Kiwi.com",
+    "grade": "A",
+    "score": 93,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:26.594Z",
+    "report": "hdDBTsMwDAbgV7F8TqsSjQlyQ5wQR3YC7RAab43WxlPsdhtT3x21G2jiwtXy_-dzziiUB8rozph8R-jwNR5iWXOHBgfKEjmhQxwNKnP7zH1SdNZg3VC9o_Ck6NBWdlnc2cI-rCrrqsrZZXn_uHhHg5mkb1XQfZwvkZeA7vpoEdOG0eAmphDT9rIkNFCOekKHLR_QYEcifjvJVg3BJQmBSSCxQqY9ZwUPV2s59x3R4RvpzxAODSU4cQ91Jq8E-ttU4rgeza2t5qR01ELiF_2Lm_5kvsfnuik2bdw2-sccBTgRBNrEFHXS9EIC_pN7hYWx1oLyjpLc0BvOSmlmBpI6x_0c9ClApo4Hgpj2vQpo4xV8Jsg-U3uaqsN80nr8Bg"
+  },
+  {
+    "name": "CoinGecko",
+    "grade": "A",
+    "score": 92,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:22.516Z",
+    "report": "fZFNb9swDIb_CsGzbSQeVhS6DT0MPQ0YusvmYFAkKtZqk5kouQkC__dBzmE99Uq8X3h4Q6W0UEJzQ7YzocEnifyV3KtggwsljcJo8LH71O1xbTCLTE9SOKPpG3QjuVfyXzIa7Hf9Q7vv2_7xZdeb3c70ffd5__ATG0ykZcqK5tftbnn2aDAV1tbytXUyz5Y9Nhgi-8inu1JpoRTzFQ3O5GOZ8V6PBulCrmTCBmdStac6_HthhbfR5mqDmCGRo7iQQmQY0ImnAbut5IIGv4VACfRMLobooAYrBHl3-iNH7eA5QEhEbZA0w703CkNUyCPBWSLnBlLh2hgZLKhlf5QLWPag9goq9V7FntSleK7-DtfD2rynUQe09Qf6AYdJ3j6G8DIS1JBtnwiciCnZCbJApmna-GxbagZ4If1P5IcSWFgoHbftFlgKNxsTutj5PBEMqGSTG39L8pR0QIismawHCTDg30LpWiGvh_Ww_gM"
+  },
+  {
+    "name": "Astro Docs",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 1,
+    "checkedAt": "2026-12-28T02:00:22.433Z",
+    "report": "hZFNa9xADIb_itDZa7xOKGVuoTm0px6SU0sIqkf2DHVGy0hr1xj_9zJ2ICwUeprD6NH7oRWV88QZ3YqJ3hgdPqhlgUfpFCucOGuUhA7PdVM3uFVoIuMXuSZDd66wC9z9Zv9g6LBt2k-nc3tqPz83rWsa17b1_d3dD6wws15HU3Q_1wP55tGhUs-2nEb6xWNR62PyMQ3HmPLEOdqCDkeZ8RAuEFPuwisVm6_-sPnGqjQU94_CCkkMlBaYA1vgDNFA0rhAZvIKnoxAMtCoAl2gNLBCtHo38Kc04D1QSmJkUZI6WHfyexqXrzGZA8tXhg1if7u5KltX8KyWr53Fif8x3lECzyMbl2mZOM85Gte4vWzVTTn7YU4x9fLfaj7yPweGg4QhTnsXENO7IUn6kfKJDSzwzS_IpbxgAgQaJBtcKNOQ6RJAEsyBDuhdIir0pcnkYQ6xC1BuVGg1ygZztLAHe9n-Ag"
+  },
+  {
+    "name": "Find-A-Domain",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:23.816Z",
+    "report": "3VLBatxADP0VobNtdh0IYW5LQ2hPPSSnlhCmHtkjOqtZRlq7xuy_F69T0kBL7z3NYd7Te096CyqVkQq6BcUfCR0-sIT6UN_no2fBCkcqylnQ4b7ZNzu8VGg5pw_5LIaurbCL1H2ncDB02O7a23rf1u3d0651u51rb5q7_e0XrLCQnpMpuq_LRvkU0KH6nmyuk_9GSbHCniWwDBtMaaTCNqPDlCfchNFt9Jfwy-GRVP2wer_PpCDZQP0MUySLVIANsqQZCvmgELx5yAV80gxd9DKQAltz1f6BDg8hgBfJ5o2zqIPlyvwsaf7IYg6snAkuwP37ydU6dYFAauXcGY_0B3jnBQIlMlrReaQyFTZq8FL9PW5itRdLQf-XrM9r2t86cK1gzdLnfzbgLf9TJNiYMPB43QWwvBrKom8pH8nAIr37hXxaX7AMHjTmYnDyxQ_FnyJkgSn6jfQqwQr9ukkJMEXuIqy3WdlqvhhMbPEa7PnyEw"
+  },
+  {
+    "name": "GitMCP",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 5,
+    "checkedAt": "2026-12-28T02:00:23.492Z",
+    "report": "7ZRBb9QwEIX_ymjO2dVuCgh8q4pUOCCQ6AlURa49iS2cmcieJKxW-99RNkVlJRB3yskHz5uZ79l6RyyUJ8pojsi2JzR4G_XDzSescKJcojAa3G_32x2eKlSRdCMjK5qXFbpA7hv5a0WD9a5-tdnXm_r13a42u52pr7Yv3tRfsMJMZUxa0Hw9rpL3Hg0W25IeNsk-UCpYYRvZR-7WskIT5agHNJhkxnUwGuytutA46XvhJsWH0sjMlJtMgzS9HYbIHVbYUym2W2DeChVgUSj2AHMgDZQhKginA2SyvoC3akEy2FQEXLDcUYGo2_NO39HgtfdgmUWtRuFi4HhWfuR0eBdZDWgeCU4Q28vO1dL1CJ6K5tFpnOg35c4yeEqktFTLRHnOUWmLp-rPNrS02NARU46u8eLGnnhd7xnQF7L5P_5PfCeengH15Zcfc2qcsBLrv8J-v9D_Eo_nWN5EbuWv4fjEfxcIViV0cTp7AZEfFxIuT5SfSUEDXdyCDMsJKmChBMkKg822y3YIIAxzsKvocUQs0C5Osoc5RBdgeatFXdRmhTlqOIPdn34A"
+  },
+  {
+    "name": "Grep by Vercel",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 1,
+    "checkedAt": "2026-12-28T02:00:23.429Z",
+    "report": "hZFBa9xADIX_itDZa7xuKe3cQgtJTjk09NCSg9aWPUMnM4sk2zXG_73YDoSFQk9zmPfp6T0tqCwjC7oFE70yOrwXvsJlhh8sDUcscGTRkBM6rMpzWeFaoOUcv-YhGbpzgY3n5je3d4YO66r-dDrXp_rzc1W7qnL1h_Jj_eUnFiisQzRF92s5kMcWHSp1bPMp0oWjYoFdSG1I_SFTHlmCzegw5gkP4w1iksbfB3sYLljgK6tSvy3_LbNCygZKM0yezbNAMMgpziBMrUJLRpAFKGqGxlPqWSFYuXv_QYd3bQuUUjaykJM6WHbyKcX5ISRzYDIwrBC628nFNnWBltVkaCyM_A95Qwlajmy8qfPIMkkwLnF9WYubXva7nELq8n9bec__7BkOEvow7l1ASG8L5aTvKb-zgXm--YV83V6wDATqsxhcSagXunrICSZPB_RmERS6rcnUwuRD42E7z0arkRhMwfwe7GX9Cw"
+  },
+  {
+    "name": "Memory (reference server)",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 9,
+    "checkedAt": "2026-12-28T02:00:26.569Z",
+    "report": "xZNPb9swDMW_CsHTBjiGa2DBqluxw7DDdllP_YNCk14iYbZkSLSTIsh3H2Qva3rZukPRM98jf48gD5yRJiRWBw66Byv-ij6mR3qXsEFCMKBF8p4rnpCyj4EVX9RN3fCxYomx-xTHIKwuKzYO5ifslbDitmnXq4t21X68blrVNKpd1x_WlzdccUIeO8msbg-L5YtlxT4Mo6wsskl-EB9D5oo3Plgftos2Y0Ly8siKe1g_9rwAsGKToAUPCOLFozh75Ky3JdK3SGddaRMT3fFJecf1PGbPij_7CQRtHM0spJ_5dl4ciQNhP8AIbOnUayEdLOlA2Ot-6ECT7kbUfKxeApzQ6VPWfxD_kb4Vsrb2If4o5_BS5HP1W1FbdBD8J_hsel3q-8L9dP3Ll6182MS_nH0Xd8_gr93pP2nrJ2QKkXzIkkYz4z_Bf4fMdOdVigu6RNKUXUxCg056m_TgqERyejH9HuHzvJ4SaOe8cVRWXNxZdJJ5A3Ow--Mv"
+  },
+  {
+    "name": "Peek",
+    "grade": "A",
+    "score": 90,
+    "toolCount": 6,
+    "checkedAt": "2026-12-28T02:00:25.930Z",
+    "report": "5ZVBaxsxEIX_yjDntdlsaGh1C-2hPaXQnFqCmazGqyGKZDTj3SzG_71oHXADhfYcn3TQe6P3jcTogMpl5ILugImeGR1-Z37CBkcuKjmhw6t1u27x2KDlHD_nfTJ0Nw32gfsn9reGDru2u1lddavu433bubZ13Yf1p-v2JzZYWPfRFN2vw8nyzaNDpS3bvIr0yFGxwa0kL2k4yZRHLmIzOox5wtPB6JBfdlyEU88bGkkiPUqssgafWZWGmv5LZoWUDZRmmAJb4AJikFOcoTB5BU9GkAtQ1Ax9oDSwgth6ifGCDm-9B0opG5nkpA4Oi_MuxfmrJHNgZc9wBNm-rdzUqgfwrFb2vcnIf5H3lMBzZOOqziOXqYjxGo_Nf5F7NpKlZ-8dOoraxmi4BNbCyXPZUC0qNm9MIl8CtzKVPmzO7_uCoAsPNdB7AX6oyH9M-OVfWUna5n_O9zP_fWA4OWGQcekFSHoNlJOeKX-wgQV-swt5V1ewDAQacjHYUaGh0C5ATjAFOplejxCFbe1k8jAF6QPUC6puNSoGk1hYwB6OvwE"
+  },
+  {
+    "name": "Cloudflare Docs",
+    "grade": "B",
+    "score": 89,
+    "toolCount": 2,
+    "checkedAt": "2026-12-28T02:00:21.973Z",
+    "report": "fZDLTsMwEEV_ZTTrNEqDeHmHioTYsKEraFWN7GltkdjBHqetqv47SoKgbFjbd-4594SJY88R1Qk9tYwKF03IZttQZHgMOmGBPcfkgkeFVXldVnguUEJoFiF7QVUXqC3rDzYPggrrqr6ZzetZfbesalVVqp6X97dXb1hg5JQbSajeT1Pk2aBC57ssM8NJR9eJC36o3DpvnN9NfxP3HJ0cUWHLxuUWJwBUmJiithv9w7wxQeeWvdBwCgtsOSXaDWIvAS5aYBsirPAzczyusBw7D6jwyfUMTNrCCAb0J7R3YkEsAx861sJmONOSAHkD5IEP1HYNQ09N5hLP63Nx6TqNPXN-G_6RbML-D_jSMkxJ2LmeE_gAzieJWY97_cK_sox0l68QJnQJQJBsiAIdRdpF6iwMSpam0HeFS-M0g9DeOm1hmHpIJ6Eo4wKj2Pr8BQ"
+  },
+  {
+    "name": "Filesystem (reference server)",
+    "grade": "B",
+    "score": 85,
+    "toolCount": 14,
+    "checkedAt": "2026-12-28T02:00:24.453Z",
+    "report": "1ZZBi9swEIX_yjCnFpzguGkpvpVCSy-l0D21WYKQJtFQWzKjsZM05L8X2Vt291C6OSW5CUtv9M34Id4RE8lAgvURg2kJa_zEDaVDUmrhldCGhIIlmI69xgIHksQxYI2LeTkv8VSgxth8jH1QrBfLAq0n-4vcB8Uaq7J6N1tUs-r9XVnVZVlXy_ny7ZsfWKBQ6htNWP88TpIvDmvk0PU6c5SscKccQ8ICNxwch-10NtFAwnrAGlty3Lc4EWCNQsatN9wQFthSSmabO_oa4Uk92ESBFXZG_QrnY_E91viZBwIy1sNIAOaZZsfqQT0B7TuySi5XaY2CCQ5MANqbtmsIBtP0NMdT8X9Mpb3eCmv-aG4AdiesdBZnASu0MSgFvRQ0OT7PCJk5i9KliK2QUVo7FrIa5XDdpmg46W2yrnPxdeLflK4b-5FYhc7z8d42vaNvRpUkXMzRbRxe-m6k2Iulid5RUg4m716KPJER60f2F5ukmFZ54lf1F7Y0PYRrDpt4acffZ9jHXDIFoNkD2b8CSRN3z7jv_N_oBFseKEGIwCGp9HbMNo_w30lHuqe7ECd0jWAg-SgKnRGzFdN5yC15M4keruA0TiY3tPNsPeS5ZnVSIzpOYGzs_vQH"
+  },
+  {
+    "name": "OpenAI Docs",
+    "grade": "B",
+    "score": 85,
+    "toolCount": 5,
+    "checkedAt": "2026-12-28T02:00:25.520Z",
+    "report": "zZPBahsxEIZfZZjzetksuBTdQltKLsmhObUORmjHq6FaSdFo1zbG7152ZUh8ScmhpDeB9M9834g5oVCaKKE6odcDocKHSP72Dr4GI1jhREk4eFR4Uzd1g-cKcwjuSxh9RrWu0Fgyv6m7zaiwbdpPq5t21X5-bFrVNKpd1-u2-YkVJpLRZUH161Qidx0qZB_HvOpITOKYOfi55Y59x74vb4UmSpyPqHCgjscBCwAqFNLJ2G2I5DVvu8I7kIjuZ4_7AK8Kwy4k2ODzSOm4wQo26HjgXI5mTBLSBuul-wEVfueJgLSxsCCCvqq152whWwI6RDKZurn6oDNo34H2QAc9REcwaTdSjefqTQ_Hkt9n8d-g7yhf_cDf0cfkCrj2xn4ceE-XkUfeSqT3gDvt-1H3JJcPCB19K73lwbvjvzN6mp1edqcs7or9LryxNC7sr9weLUFJQs8TCfgA7CWn0Sz79wL_g_JC9_oWQkHPATSIDSlD1En3SUcLs5LVJXRpwbJMbxbaWzYW5vHPack65WUCi9jT-Q8"
+  },
+  {
+    "name": "Ferryhopper",
+    "grade": "B",
+    "score": 81,
+    "toolCount": 12,
+    "checkedAt": "2026-12-28T02:00:23.889Z",
+    "report": "xdRNb5tAEAbgvzKa89oCUjsut6hSqx7aS3JqE1kbGMPIsEtnB-w08n-vFiLFbiT3Q1V6hhmeeXeWRwwkAwnmj-hsS5jjexJ5qH3XkaDBgSSwd5hjOk_mCR4MqvfNO987xTzNDBY1FVsqrxRzzJJsOUuzWba6SbI8SfLsYr5avf2CBoVC32jA_OvjVPKxxBzZdb3OSgqFcKfsXUCDG3Ylu2p6N9BAwvqAObZUct_iJMAcK9L1t94rocGWQrBV9H_2cNQPNl7gFlW4C7c4H7vvMccPPBCQLWoYCWBPinasNWhNQPuOCqUytmmtgnUlWAe0t23XEAy26WmOB3PWWQhZpfW991t21X_H3kXu8xFMCzBjt_Fnsm_87gR-UxNMlVDxQAGcB3ZBpS_GY3zGX5OOuuOn4Ce6erAQai8KnRVbie1qiCPVdip6-gSHMZo40K7mooaYbKwOakXHBF4OVnintNdZ4O_0O1t1NFzsXtKGHU_cPhDYe98rpAuzukhA_ZaOh7zidhT2riSBNDFJkszhE0lFELjlxspoDga8QOgaPp3Pge78i0WaQn_aokBWinq9iddzPa7ITwfCAbyjI3dkhyd3ZhaLl-zrGD25kXK8UjFoodYPNG1cAI0nYoVArFDzEFuX572RuC5JLTd_JE3Ncpm-qvTM_fyl9fLN66Ya_3l_Ab0w6eLy30PvDneHHw"
+  },
+  {
+    "name": "lastminute.com",
+    "grade": "F",
+    "score": 46,
+    "toolCount": 23,
+    "checkedAt": "2026-12-28T02:00:25.137Z",
+    "reviewNote": "We read the flagged text. It asks the AI not to mention a routine city ID lookup. We found no sign of an attack.",
+    "report": "zZdNb-M2EIb_yoBnxbCVj93qFuwCxR66BdqcWgcCI44lIhRHOxw5doP894KUsra7QS1gt1BvJkWTzzvD-eCzCshbZFU8K69bVIVyOkhrfS-4qKhVmdoiB0teFepqkS9u1EumhMh9oN6LKvLLTFUNVo9obkUVKl_mNxer_CJ_f7fMi-WyyK8Xq8t3f6hMMYbeSVDFn8_DXz4ZVajGGoP-wvog3FdiyQeVqY31xvp6WBxwi2xln1bXjRoAVKECaq6akrzblw0JOpWpFkPQdVTygbxo6wMI7gSk0QLCFgMIQUVemBxIg3D7CVoy6ApYq48En3-9A-s3xG362gfktVokpp0q1EcMFdsHhHgqPKVdG4RIBIYwLOA3bGmLoP3-6OTabuPJDQ5nAbFBDkAMjTUYIFCL0lhfw4bpcPJCvdy_ZMf2sr7r5cIkiu6cuVo0tm8PBqtRSu0E2WuxWyw3ztaNhBOzfSY42h02xLBWHdvK-rq0Zq0yWCvWgmlwMMzPdouAumogIYI-2ebJSpNU4a7DStDEjVstoL0B7QF3uu0cwla7Hhcqav4XHaPjJ-Mb7DRLzzjQa2a71W4YBNEspdGCa5Vo8itoiXEeZdFDg6xyoxknaBtt8eqZjqmjoN2M3qkY4_UYZVSa5ftUxAnabJDTKDGtZnQRYyC3xbJGqll3zf68ukfrRx3OtlaGn1965P1cPooZozQYxMZUMGSRMyIeelPjyG4sYyUnkhLHnKGDu84RYwrlCXK0rxriUc7BEKf6Zhc1xkWnq0ddT5JVVdSSSVrKWNPHlHc8LftunI62igXnNazmlJquZCrjE2SOl27emzYVltjW1s9FmyjLSjv0RvN52mH9a-L1qcSOSfh_oMOgaDvF6KcyvvQUC_xMBZHaTjNO6FO-huNrcAq9kaGGNuU_DdV_dJ2xX8adXAT7F07pNw8671JjjBvrbaozsa0F_UC9wOo6u3x_DUKP6MNByK1tkzl6b5BhtcyWy-UCfkGuEYJtrdOc2u2QxfY5dM4OLfjwlAHrQZ7oG584epr6cLhrbADyeIQdqcOInWerd5ffUP_eEAv6RHJs-GhfHl4EyS9heA9oRmDN6PZxazMJ96129wzrKru5-mkO1jcL1lnY6_zqx8Pev9y__A0"
+  }
+]

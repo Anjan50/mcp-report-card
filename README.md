@@ -2,7 +2,8 @@
 
 **Grade any MCP server from A to F, with a plain-English fix for every problem.**
 
-[Try it in your browser](https://anjan50.github.io/mcp-report-card/), nothing to install.
+[Try it in your browser](https://anjan50.github.io/mcp-report-card/), nothing to install, or see
+[how popular servers score](https://anjan50.github.io/mcp-report-card/#leaderboard).
 
 ![The website showing a report card with grade D for a messy example server](docs/screenshot.jpg)
 

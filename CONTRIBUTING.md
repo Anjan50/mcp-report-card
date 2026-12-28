@@ -31,6 +31,7 @@ tool list  ->  checks  ->  grade  ->  terminal, link, badge or website
 | `src/report.ts` | Turn findings into a score and grade |
 | `src/share.ts` | Links and badges |
 | `src/cli.ts`, `src/format.ts` | The command line tool |
+| `leaderboard/` | The servers on the leaderboard, and the script that grades them |
 | `web/src/` | The website. It uses the same checks as the command line. |
 
 ## Add a check
@@ -81,6 +82,14 @@ A good check:
 - rarely flags something that is fine, because false alarms make people ignore the report
 - says exactly what to change
 - uses `high` only for things that can mislead or harm the user
+
+## Add a server to the leaderboard
+
+1. Add its name and address to `leaderboard/servers.json`, in alphabetical order. It must be public and work without signing in.
+2. Run `npm run leaderboard` to grade it. This also grades the others and updates `results.json`. Commit both files.
+
+If the script reports a high finding, read the text it found first. Then add a `reviewNote` that says fairly what it does.
+We only add servers that are started with a command when they are official reference servers, because CI runs that command.
 
 ## Send a pull request
 
