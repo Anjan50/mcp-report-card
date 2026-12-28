@@ -8,6 +8,7 @@ import { createReport } from "../../src/report.ts";
 import { shareLink } from "../../src/share.ts";
 import type { Category, Report } from "../../src/types.ts";
 import { CheckForm } from "./CheckForm.tsx";
+import { DemoVideo } from "./DemoVideo.tsx";
 import { siteUrl } from "./links.ts";
 import { ReportCard } from "./ReportCard.tsx";
 
@@ -53,6 +54,8 @@ export function HomePage({ linkError }: { linkError?: string }) {
           </div>
         </div>
       </section>
+
+      <DemoVideo />
 
       <section className="page">
         <h2>What gets checked</h2>

@@ -20,6 +20,9 @@ jobs:
       # Servers that are down keep the grade saved in results.json.
       - run: npm run leaderboard
       - run: npm run build:web
+      - name: Add the demo video, which is stored on the release
+        run: gh release download v1.0.0 --pattern demo.mp4 --dir web/dist
+        env: { GH_TOKEN: "${{ github.token }}" }
       - uses: actions/upload-pages-artifact@v5
         with: { path: web/dist }
   # A separate job, so code from the graded servers never runs with permission to publish.
