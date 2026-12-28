@@ -1,0 +1,57 @@
+{
+  "name": "mcp-report-card",
+  "version": "1.0.0",
+  "description": "Grade any MCP server from A to F, with a plain-English fix for every problem.",
+  "license": "MIT",
+  "author": "Anjan50",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anjan50/mcp-report-card.git"
+  },
+  "homepage": "https://anjan50.github.io/mcp-report-card/",
+  "bugs": "https://github.com/Anjan50/mcp-report-card/issues",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "agents",
+    "linter",
+    "security",
+    "cli"
+  ],
+  "bin": {
+    "mcp-report-card": "dist/cli.js"
+  },
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "build": "tsc -p tsconfig.build.json",
+    "build:web": "vite build web",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build && npm run build:web",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
