@@ -44,6 +44,8 @@
     "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/gochi-hand": "^6.0.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
