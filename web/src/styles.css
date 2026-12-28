@@ -108,7 +108,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .note { margin-top: 3rem; max-width: 70ch; color: var(--soft-ink); }
 
 /* Leaderboard */
-.leaderboard-intro { max-width: 60rem; margin: 0 auto; }
+.leaderboard-intro { max-width: 56rem; margin: 0 auto; }
 .leaderboard { width: 100%; border-collapse: collapse; text-align: left; }
 .leaderboard th, .leaderboard td { padding: 0.55rem 1rem 0.55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
 .leaderboard thead th { border-bottom: 2px solid var(--ink); }
