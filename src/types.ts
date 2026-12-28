@@ -49,6 +49,8 @@ export interface Check {
   category: Category;
   /** Why this matters, for someone who has never heard of the problem. */
   why: string;
+  /** Return false when the snapshot does not contain enough information for this check. */
+  appliesTo?(server: ServerSnapshot): boolean;
   run(server: ServerSnapshot): Finding[];
 }
 
@@ -61,5 +63,5 @@ export interface Report {
   checkedAt: string;
   score: number;
   grade: Grade;
-  results: { checkId: string; findings: Finding[] }[];
+  results: { checkId: string; findings: Finding[]; notChecked?: true }[];
 }

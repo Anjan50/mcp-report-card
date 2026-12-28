@@ -5,8 +5,9 @@ export const serverInfo: Check = {
   title: "The server introduces itself",
   category: "Correctness",
   why: "A version number makes bugs reportable. Instructions tell the model how the tools fit together.",
+  // A pasted tool list says nothing about the server, so there is nothing to judge.
+  appliesTo(server) { return server.info !== undefined; },
   run(server) {
-    // A pasted tool list says nothing about the server, so there is nothing to judge.
     if (!server.info) return [];
 
     const findings: Finding[] = [];

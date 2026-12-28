@@ -18,12 +18,12 @@ export function ReportCard({ report }: { report: Report }) {
         </div>
       </div>
       <ul className="card-rows">
-        {report.results.map(({ checkId, findings }) => (
+        {report.results.map(({ checkId, findings, notChecked }) => (
           <li key={checkId}>
             <span>{checks.find((check) => check.id === checkId)?.title}</span>
-            {findings.length === 0
-              ? <span className="pass">Pass</span>
-              : <span className="fail">{findings.length} to fix</span>}
+            {findings.length > 0
+              ? <span className="fail">{findings.length} to fix</span>
+              : notChecked ? <span>Not checked</span> : <span className="pass">Pass</span>}
           </li>
         ))}
       </ul>

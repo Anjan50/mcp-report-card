@@ -15,7 +15,9 @@ export function createReport(server: ServerSnapshot): Report {
     server: { name: server.name, version: server.info?.version },
     toolCount: server.tools.length,
     checkedAt: new Date().toISOString(),
-    results: checks.map((check) => ({ checkId: check.id, findings: check.run(server) })),
+    results: checks.map((check) => check.appliesTo?.(server) === false
+      ? { checkId: check.id, findings: [], notChecked: true }
+      : { checkId: check.id, findings: check.run(server) }),
   });
 }
 

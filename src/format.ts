@@ -18,8 +18,12 @@ export function formatReport(report: Report): string {
     `  Grade ${paint(GRADE_STYLE[report.grade], report.grade)} (${report.score} out of 100)`,
     "",
   ];
-  for (const { checkId, findings } of report.results) {
+  for (const { checkId, findings, notChecked } of report.results) {
     const title = checks.find((check) => check.id === checkId)?.title ?? checkId;
+    if (notChecked && findings.length === 0) {
+      lines.push(`  ${paint("gray", "–")} ${title} (Not checked)`);
+      continue;
+    }
     lines.push(`  ${findings.length === 0 ? paint("green", "✓") : paint("red", "✗")} ${title}`);
     for (const { severity, tool, message, fix } of findings.slice(0, MAX_FINDINGS_SHOWN)) {
       const where = tool ? `${clean(tool)}: ` : "";

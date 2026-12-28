@@ -1,4 +1,8 @@
 import { expect, it } from "vitest";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { ReportCard } from "../web/src/ReportCard.tsx";
+import { formatReport } from "../src/format.ts";
 import good from "../examples/good.json";
 import messy from "../examples/messy.json";
 import poisoned from "../examples/poisoned.json";
@@ -34,4 +38,32 @@ it("compares grades", () => {
   expect(meetsGrade("A", "B")).toBe(true);
   expect(meetsGrade("B", "B")).toBe(true);
   expect(meetsGrade("C", "B")).toBe(false);
+});
+
+
+it("shows unavailable server details as not checked without changing the score", () => {
+  const complete = createReport(server(tool()));
+  const pasted = createReport({ name: "pasted", tools: [tool()] });
+  expect(pasted.score).toBe(complete.score);
+  expect(pasted.grade).toBe(complete.grade);
+  expect(pasted.results.find(({ checkId }) => checkId === "server-info"))
+    .toEqual({ checkId: "server-info", findings: [], notChecked: true });
+  expect(complete.results.find(({ checkId }) => checkId === "server-info"))
+    .toEqual({ checkId: "server-info", findings: [] });
+
+  expect(formatReport(pasted)).toContain("The server introduces itself (Not checked)");
+  expect(formatReport(complete)).toContain("✓ The server introduces itself");
+  const pastedHtml = renderToStaticMarkup(createElement(ReportCard, { report: pasted }));
+  expect(pastedHtml).toContain("<span>The server introduces itself</span><span>Not checked</span>");
+  const completeHtml = renderToStaticMarkup(createElement(ReportCard, { report: complete }));
+  expect(completeHtml).toContain('<span>The server introduces itself</span><span class="pass">Pass</span>');
+});
+
+it("still checks server details that are known to be missing", () => {
+  const missing = createReport({ name: "connected", info: {}, tools: [tool()] });
+  expect(missing.score).toBe(95);
+  expect(missing.results.find(({ checkId }) => checkId === "server-info")).toMatchObject({
+    findings: [{ severity: "low" }, { severity: "low" }],
+  });
+  expect(formatReport(missing)).toContain("✗ The server introduces itself");
 });
