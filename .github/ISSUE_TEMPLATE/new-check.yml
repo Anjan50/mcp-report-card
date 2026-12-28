@@ -1,0 +1,16 @@
+name: Idea for a check
+description: A problem in MCP servers that we should catch
+labels: [new check]
+body:
+  - type: textarea
+    attributes:
+      label: What problem should it find?
+      description: Say who it hurts and how. A real example is the most useful thing you can add.
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: What similar thing is fine and should not be flagged?
+  - type: checkboxes
+    attributes:
+      label: Would you like to build it?
+      options: [{ label: "Yes, I would like to try" }]
