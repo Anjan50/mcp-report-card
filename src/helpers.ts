@@ -1,8 +1,29 @@
 import type { JsonSchema, ServerSnapshot, Tool } from "./types.ts";
 
 /** The inputs a tool accepts, as [name, schema] pairs. */
-export function paramsOf(tool: Tool): [string, JsonSchema][] {
-  return Object.entries(tool.inputSchema?.properties ?? {});
+export function paramsOf(tool: Tool, includeNested = false): [string, JsonSchema][] {
+  if (!includeNested) return Object.entries(tool.inputSchema?.properties ?? {});
+
+  const params: [string, JsonSchema][] = [];
+  function visit(schema: unknown, path: string) {
+    if (!isSchema(schema)) return;
+    if (isSchema(schema.properties)) {
+      for (const [name, child] of Object.entries(schema.properties)) {
+        const childPath = path ? `${path}.${name}` : name;
+        params.push([childPath, isSchema(child) ? child : {}]);
+        visit(child, childPath);
+      }
+    }
+    // Array items are anonymous: report their named fields at the array's path.
+    visit(schema.items, path);
+  }
+
+  visit(tool.inputSchema, "");
+  return params;
+}
+
+function isSchema(value: unknown): value is JsonSchema {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
 /** Splits a name into lowercase words: "deleteUser" and "delete_user" both give ["delete", "user"]. */
