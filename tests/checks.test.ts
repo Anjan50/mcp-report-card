@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { checks } from "../src/checks/index.ts";
+import { parseTools } from "../src/parse-tools.ts";
 import type { ServerSnapshot } from "../src/types.ts";
 import { server, tool, toolWithInputs } from "./helpers.ts";
 
@@ -108,6 +109,54 @@ describe("tool-descriptions", () => {
 it("input-descriptions flags unexplained inputs once per tool", () => {
   const vague = tool({ inputSchema: { type: "object", properties: { id: { type: "string" }, x: { type: "string" } } } });
   expect(run("input-descriptions", server(vague))).toEqual(["medium"]);
+});
+
+describe("nested input descriptions", () => {
+  const check = checks.find((candidate) => candidate.id === "input-descriptions")!;
+
+  it("reports missing descriptions using the object and array field paths", () => {
+    const nested = tool({
+      inputSchema: { type: "object", properties: {
+        options: { type: "object", description: "Options", properties: {
+          sort: { type: "string", description: "  " },
+        } },
+        entities: { type: "array", description: "Entities", items: {
+          type: "object", properties: {
+            name: { type: "string" },
+            details: { type: "object", description: "Details", properties: {
+              id: { type: "string", description: "Entity ID" },
+            } },
+          },
+        } },
+      } },
+    });
+    expect(check.run(server(nested))).toEqual([{
+      severity: "medium", tool: nested.name,
+      message: 'No description for "options.sort", "entities.name".',
+      fix: "Give each input a description with the expected format and an example value.",
+    }]);
+  });
+
+  it("allows fully explained array fields without requiring a description on items", () => {
+    const nested = tool({ inputSchema: { type: "object", properties: {
+      entities: { type: "array", description: "Entities", items: {
+        type: "object", properties: { name: { type: "string", description: "Name" } },
+      } },
+    } } });
+    expect(check.run(server(nested))).toEqual([]);
+  });
+
+  it("handles malformed nested fields in pasted JSON", () => {
+    const tools = parseTools([{ name: "example", inputSchema: { properties: {
+      entities: { description: "Entities", items: { properties: {
+        name: { description: 123 },
+        malformed: null,
+      } } },
+      invalid: { description: "Invalid schema", items: { properties: 42 } },
+    } } }]);
+    expect(check.run(server(...tools)).map((finding) => finding.message))
+      .toEqual(['No description for "entities.name", "entities.malformed".']);
+  });
 });
 
 it.each([["search notes", "medium"], ["query", "low"]])("tool-names: %j is %s", (name, severity) => {

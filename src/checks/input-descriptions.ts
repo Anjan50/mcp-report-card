@@ -8,7 +8,7 @@ export const inputDescriptions: Check = {
   why: "If an input is called \"id\" and nothing else is said, the model has to guess which id. Wrong guesses become failed calls.",
   run(server) {
     return server.tools.flatMap((tool) => {
-      const unexplained = paramsOf(tool).filter(([, schema]) => !schema.description?.trim()).map(([name]) => name);
+      const unexplained = paramsOf(tool, true).filter(([, schema]) => typeof schema.description !== "string" || !schema.description.trim()).map(([name]) => name);
       if (unexplained.length === 0) return [];
       return [{
         severity: "medium" as const,
